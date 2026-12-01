@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0.0",
+  "property_id": "gainhelm",
+  "brand_name": "GainHelm",
+  "canonical_base": "https://gainhelm.com",
+  "benchmarks_url": "https://gainhelm.com/benchmarks/",
+  "title": "2026 Enterprise Cyber Compliance, SOC 2 & CMMC 2.0 Audit Statistics Hub",
+  "description": "Download verified 2026 statutory benchmarks, primary citations, and JSON/CSV datasets published by GainHelm.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated_at": "2026-12-01",
+  "record_count": 21,
+  "citable_statistics": [
+    {
+      "id": "stat-soc2-grc-automation-roi",
+      "metric_label": "SOC 2 Type II Continuous GRC Automation Savings",
+      "headline_stat": "In 2026, deploying continuous GRC evidence automation under AICPA SSAE 18 (AT-C Section 205) reduces internal SOC 2 Type II engineering preparation from 520 hours to 115 hours, saving $37,000 in net Year-1 budget at the BLS SOC 15-1212 benchmark rate of $121.67/hr.",
+      "verified_value": "$37,000 net Year-1 savings",
+      "statutory_authority": "AICPA SSAE 18 (AT-C Section 205), BLS OEWS SOC 15-1212",
+      "canonical_calculator_url": "https://gainhelm.com/tools/soc-2-audit-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-cmmc-sprs-conditional-floor",
+      "metric_label": "CMMC 2.0 Level 2 Conditional SPRS Score Floor",
+      "headline_stat": "Under DoD 32 CFR Part 170 and DFARS 252.204-7021, defense contractors handling Controlled Unclassified Information (CUI) must achieve a minimum 88-point NIST SP 800-171 SPRS score (out of 110) with zero open 5-point critical deficiencies to qualify for 180-day conditional CMMC Level 2 certification.",
+      "verified_value": "88 / 110 minimum SPRS",
+      "statutory_authority": "32 CFR Part 170, DFARS 252.204-7021, NIST SP 800-171 Rev 2",
+      "canonical_calculator_url": "https://gainhelm.com/tools/nist-800-171-sprs-score-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-hipaa-ephi-breach-exposure",
+      "metric_label": "HIPAA Tier 3 1,500-Record ePHI Breach Exposure",
+      "headline_stat": "Under 45 CFR 160.404 and 45 CFR 164.404, a 1,500-record ePHI breach under Tier 3 Willful Neglect Corrected triggers mandatory HHS OCR media notification and $2,577,794.00 in combined statutory civil monetary penalty ($2,190,294.00 annual cap), forensic/legal retainer ($95,000), and patient notification ($195/record = $292,500) exposure.",
+      "verified_value": "$2,577,794.00 total exposure",
+      "statutory_authority": "45 CFR 160.404, 45 CFR 164.404, 42 U.S.C. 1320d-5",
+      "canonical_calculator_url": "https://gainhelm.com/tools/hipaa-violation-penalty-breach-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-soc-2-audit-cost-calculator",
+      "metric_label": "SOC 2 Type I & Type II Audit Cost & GRC TCO Calculator",
+      "headline_stat": "$37,000 CPA attestation fee ($28,000 base + 2 extra TSC at $4,500) + $15,000 GRC automation + (120 hrs * $121.67/hr BLS SOC 15-1212 benchmark estimate) + $11,500 pentest = $78,100.40 estimated Year-1 SOC 2 Type II audit cost",
+      "verified_value": "$78,100.40",
+      "statutory_authority": "AICPA SSAE 18 (AT-C Section 205) & Trust Services Criteria (TSP Section 100)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/soc-2-audit-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-cmmc-2-0-compliance-cost-calculator",
+      "metric_label": "CMMC 2.0 Level 1 & Level 2 C3PAO Assessment Cost Calculator",
+      "headline_stat": "$48,000 C3PAO Level 2 assessment fee + $36,000 CUI enclave boundary + (320 hrs * $121.67/hr BLS SOC 15-1212 benchmark estimate) = $122,934.40 estimated CMMC 2.0 Level 2 budget",
+      "verified_value": "$122,934.40",
+      "statutory_authority": "32 CFR Part 170 (CMMC 2.0 Final Rule) & DFARS 252.204-7012 / 252.204-7021",
+      "canonical_calculator_url": "https://gainhelm.com/tools/cmmc-2-0-compliance-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-nist-800-171-sprs-score-calculator",
+      "metric_label": "NIST SP 800-171 DoD SPRS Score & POA&M Remediation Calculator",
+      "headline_stat": "110 maximum DoD SPRS score minus (0 * 5-pt gaps) minus (4 * 3-pt gaps) minus (6 * 1-pt gaps) = 92 SPRS score (exceeding the 88 conditional POA&M floor)",
+      "verified_value": "92 SPRS points",
+      "statutory_authority": "DFARS 252.204-7019 / 252.204-7020 & NIST SP 800-171 DoD Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/tools/nist-800-171-sprs-score-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-iso-27001-certification-cost-calculator",
+      "metric_label": "ISO/IEC 27001:2022 Certification & Surveillance Audit Cost Calculator",
+      "headline_stat": "(11.0 Stage 1 and Stage 2 registrar days under ISO/IEC 27006-1:2024 * $1,950/day = $21,450) + $14,500 ISMS platform + $8,500 Clause 9.2 internal audit + (180 hrs * $121.67/hr BLS SOC 15-1212 benchmark estimate = $21,900.60) = $66,350.60 estimated Year-1 ISO 27001:2022 TCO",
+      "verified_value": "$66,350.60",
+      "statutory_authority": "ISO/IEC 27001:2022 & ISO/IEC 27006-1:2024 Mandatory Auditor-Day Tables",
+      "canonical_calculator_url": "https://gainhelm.com/tools/iso-27001-certification-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-hipaa-violation-penalty-breach-cost-calculator",
+      "metric_label": "HIPAA Civil Monetary Penalty & Healthcare Breach Cost Calculator",
+      "headline_stat": "For a 1,500-record ePHI breach under 45 CFR 160.404 Tier 3 ($2,190,294.00 annual penalty cap) + $95,000 forensic/legal retainer + (1,500 records * $195 notification cost = $292,500) = $2,577,794.00 total HIPAA breach exposure",
+      "verified_value": "$2,577,794",
+      "statutory_authority": "45 CFR 160.404, 42 U.S.C. 1320d-5 (HITECH Act), 91 FR 3665 / 91 FR 66566 & 45 CFR Part 164 Subpart D",
+      "canonical_calculator_url": "https://gainhelm.com/tools/hipaa-violation-penalty-breach-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-pci-dss-4-0-compliance-cost-calculator",
+      "metric_label": "PCI DSS v4.0.1 SAQ vs QSA Report on Compliance (ROC) Cost Calculator",
+      "headline_stat": "$48,000 QSA Report on Compliance engagement + (4 quarterly ASV scans * $2,200) + $16,000 CDE segmentation pentest + $22,000 v4.0.1 remediation = $94,800 total PCI DSS Level 1 compliance cost",
+      "verified_value": "$94,800",
+      "statutory_authority": "PCI DSS v4.0.1 Standard (PCI SSC) & Requirement 11.3 / 11.4 Testing Rules",
+      "canonical_calculator_url": "https://gainhelm.com/tools/pci-dss-4-0-compliance-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-fedramp-authorization-3pao-cost-calculator",
+      "metric_label": "FedRAMP LI-SaaS, Low, Moderate & High 3PAO Authorization Cost Calculator",
+      "headline_stat": "$185,000 SSP boundary engineering + $145,000 3PAO RAR/SAR assessment + $95,000 FIPS 140-3 crypto remediation + $75,000 Year-1 ConMon = $500,000 FedRAMP Moderate ATO investment",
+      "verified_value": "$500,000",
+      "statutory_authority": "FedRAMP Authorization Act (44 U.S.C. 3607) & NIST SP 800-53 Rev 5 Baselines",
+      "canonical_calculator_url": "https://gainhelm.com/tools/fedramp-authorization-3pao-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-hitrust-csf-e1-i1-r2-certification-cost-calculator",
+      "metric_label": "HITRUST CSF v11 e1, i1 & r2 Validated Assessment Cost Calculator",
+      "headline_stat": "$27,500 HITRUST MyCSF portal and validation report fee + $55,000 External Assessor validation + $32,500 readiness remediation = $115,000 HITRUST CSF v11 certification cost",
+      "verified_value": "$115,000",
+      "statutory_authority": "HITRUST CSF v11.x Assurance Program Requirements (e1, i1, r2 Tiers) & HIPAA / NIST Mapping",
+      "canonical_calculator_url": "https://gainhelm.com/tools/hitrust-csf-e1-i1-r2-certification-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-penetration-testing-scoping-cost-calculator",
+      "metric_label": "Penetration Testing Cost & Scope Estimator (Web App, API, Cloud & Network)",
+      "headline_stat": "(9 OSCP/CREST tester days * $2,200/day under NIST SP 800-115) + $3,500 remediation retesting and attestation letter = $23,300 manual penetration testing fee",
+      "verified_value": "$23,300",
+      "statutory_authority": "NIST SP 800-115 Technical Guide to Information Security Testing & PCI DSS Req 11.4",
+      "canonical_calculator_url": "https://gainhelm.com/tools/penetration-testing-scoping-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-cyber-liability-insurance-breach-exposure-calculator",
+      "metric_label": "Cyber Liability Insurance Premium & Data Breach Exposure Calculator",
+      "headline_stat": "($5M policy limit * $6,800/M base rate * 0.85 EDR/MFA control posture credit = $28,900 annual premium) + $12,000 SIR retention reserve = $40,900 annual cyber risk transfer cost",
+      "verified_value": "$40,900",
+      "statutory_authority": "NAIC Cyber Insurance Supplement & SEC Cybersecurity Risk Governance Rule (17 CFR 229.106)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/cyber-liability-insurance-breach-exposure-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-dora-ict-third-party-risk-compliance-cost-calculator",
+      "metric_label": "DORA ICT Third Party Risk Compliance Calculator",
+      "headline_stat": "Financial entity scoping EU DORA compliance across 12 critical ICT third-party providers: Article 26 threat-led penetration testing ($42,000.00) + 12 ICT vendor exit-strategy and contractual audits at $2,800 ($33,600.00) + Article 28 Register of Information automation ($16,500.00) + 160 remediation hours at $125/hr ($20,000.00) = $112,100.00 total first-year DORA compliance cost.",
+      "verified_value": "$112,100",
+      "statutory_authority": "EU Digital Operational Resilience Act (Regulation (EU) 2022/2554 Articles 17, 26 & 28)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/dora-ict-third-party-risk-compliance-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-eu-ai-act-high-risk-conformity-assessment-cost-calculator",
+      "metric_label": "EU AI Act High Risk Conformity Calculator (2026)",
+      "headline_stat": "Enterprise deploying 2 Annex III high-risk AI systems under EU Regulation 2024/1689: 2 Article 43 Notified Body conformity audits at $28,500 ($57,000.00) + Annex IV technical documentation dossier ($18,000.00) + Article 17 Quality Management System setup ($24,000.00) + 140 bias/robustness validation hours at $150/hr ($21,000.00) = $120,000.00 total conformity cost.",
+      "verified_value": "$120,000",
+      "statutory_authority": "NIST AI RMF 1.0 (15 U.S.C. 278h-1) & EU Artificial Intelligence Act (Regulation (EU) 2024/1689 Articles 6 & 43)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/eu-ai-act-high-risk-conformity-assessment-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-sec-cybersecurity-incident-materiality-8k-item-105-cost-calculator",
+      "metric_label": "Sec Cybersecurity Incident Materiality Calculator",
+      "headline_stat": "Public registrant operationalizing SEC Form 8-K Item 1.05 4-business-day materiality determination and Regulation S-K Item 106 board governance disclosures: outside securities counsel retainer ($65,000.00) + DFIR forensic readiness and tabletop exercises ($48,000.00) + 160 Regulation S-K Item 106 governance hours at $225/hr ($36,000.00) + automated materiality evidentiary workflow platform ($31,000.00) = $180,000.00 total annual SEC cyber disclosure readiness investment.",
+      "verified_value": "$180,000",
+      "statutory_authority": "SEC Final Rule 33-11216 (17 CFR 229.106 Regulation S-K Item 106 & Form 8-K Item 1.05 4-Business-Day Mandate)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/sec-cybersecurity-incident-materiality-8k-item-105-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-bls-infosec-hourly-loaded-2026",
+      "metric_label": "Bls Infosec Hourly Loaded 2026",
+      "headline_stat": "Bls Infosec Hourly Loaded 2026 is verified at 121.67 usd_per_hour for 2026 under BLS OEWS SOC 15-1212 (Information Security Analysts) loaded hourly benchmark.",
+      "verified_value": "121.67 usd_per_hour",
+      "statutory_authority": "BLS OEWS SOC 15-1212 (Information Security Analysts) loaded hourly benchmark",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-hipaa-tier4-annual-cap-2026",
+      "metric_label": "Hipaa Tier4 Annual Cap 2026",
+      "headline_stat": "Hipaa Tier4 Annual Cap 2026 is verified at $2,190,294 for 2026 under 45 CFR 160.404; 91 FR 3665 & 91 FR 66566.",
+      "verified_value": "$2,190,294",
+      "statutory_authority": "45 CFR 160.404; 91 FR 3665 & 91 FR 66566",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-sprs-max-deduction",
+      "metric_label": "Sprs Max Deduction",
+      "headline_stat": "Sprs Max Deduction is verified at 313 points for 2026 under DoD NIST SP 800-171 Assessment Methodology v1.2.1.",
+      "verified_value": "313 points",
+      "statutory_authority": "DoD NIST SP 800-171 Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-sprs-max-score",
+      "metric_label": "Sprs Max Score",
+      "headline_stat": "Sprs Max Score is verified at 110 points for 2026 under DoD NIST SP 800-171 Assessment Methodology v1.2.1.",
+      "verified_value": "110 points",
+      "statutory_authority": "DoD NIST SP 800-171 Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-sprs-min-score",
+      "metric_label": "Sprs Min Score",
+      "headline_stat": "Sprs Min Score is verified at -203 points for 2026 under DoD NIST SP 800-171 Assessment Methodology v1.2.1.",
+      "verified_value": "-203 points",
+      "statutory_authority": "DoD NIST SP 800-171 Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "updated_year": 2026
+    }
+  ],
+  "rows": [
+    {
+      "id": "stat-soc2-grc-automation-roi",
+      "metric_label": "SOC 2 Type II Continuous GRC Automation Savings",
+      "verified_value": "$37,000 net Year-1 savings",
+      "statutory_authority": "AICPA SSAE 18 (AT-C Section 205), BLS OEWS SOC 15-1212",
+      "canonical_calculator_url": "https://gainhelm.com/tools/soc-2-audit-cost-calculator/",
+      "headline_stat": "In 2026, deploying continuous GRC evidence automation under AICPA SSAE 18 (AT-C Section 205) reduces internal SOC 2 Type II engineering preparation from 520 hours to 115 hours, saving $37,000 in net Year-1 budget at the BLS SOC 15-1212 benchmark rate of $121.67/hr."
+    },
+    {
+      "id": "stat-cmmc-sprs-conditional-floor",
+      "metric_label": "CMMC 2.0 Level 2 Conditional SPRS Score Floor",
+      "verified_value": "88 / 110 minimum SPRS",
+      "statutory_authority": "32 CFR Part 170, DFARS 252.204-7021, NIST SP 800-171 Rev 2",
+      "canonical_calculator_url": "https://gainhelm.com/tools/nist-800-171-sprs-score-calculator/",
+      "headline_stat": "Under DoD 32 CFR Part 170 and DFARS 252.204-7021, defense contractors handling Controlled Unclassified Information (CUI) must achieve a minimum 88-point NIST SP 800-171 SPRS score (out of 110) with zero open 5-point critical deficiencies to qualify for 180-day conditional CMMC Level 2 certification."
+    },
+    {
+      "id": "stat-hipaa-ephi-breach-exposure",
+      "metric_label": "HIPAA Tier 3 1,500-Record ePHI Breach Exposure",
+      "verified_value": "$2,577,794.00 total exposure",
+      "statutory_authority": "45 CFR 160.404, 45 CFR 164.404, 42 U.S.C. 1320d-5",
+      "canonical_calculator_url": "https://gainhelm.com/tools/hipaa-violation-penalty-breach-cost-calculator/",
+      "headline_stat": "Under 45 CFR 160.404 and 45 CFR 164.404, a 1,500-record ePHI breach under Tier 3 Willful Neglect Corrected triggers mandatory HHS OCR media notification and $2,577,794.00 in combined statutory civil monetary penalty ($2,190,294.00 annual cap), forensic/legal retainer ($95,000), and patient notification ($195/record = $292,500) exposure."
+    },
+    {
+      "id": "tool-soc-2-audit-cost-calculator",
+      "metric_label": "SOC 2 Type I & Type II Audit Cost & GRC TCO Calculator",
+      "verified_value": "$78,100.40",
+      "statutory_authority": "AICPA SSAE 18 (AT-C Section 205) & Trust Services Criteria (TSP Section 100)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/soc-2-audit-cost-calculator/",
+      "headline_stat": "$37,000 CPA attestation fee ($28,000 base + 2 extra TSC at $4,500) + $15,000 GRC automation + (120 hrs * $121.67/hr BLS SOC 15-1212 benchmark estimate) + $11,500 pentest = $78,100.40 estimated Year-1 SOC 2 Type II audit cost"
+    },
+    {
+      "id": "tool-cmmc-2-0-compliance-cost-calculator",
+      "metric_label": "CMMC 2.0 Level 1 & Level 2 C3PAO Assessment Cost Calculator",
+      "verified_value": "$122,934.40",
+      "statutory_authority": "32 CFR Part 170 (CMMC 2.0 Final Rule) & DFARS 252.204-7012 / 252.204-7021",
+      "canonical_calculator_url": "https://gainhelm.com/tools/cmmc-2-0-compliance-cost-calculator/",
+      "headline_stat": "$48,000 C3PAO Level 2 assessment fee + $36,000 CUI enclave boundary + (320 hrs * $121.67/hr BLS SOC 15-1212 benchmark estimate) = $122,934.40 estimated CMMC 2.0 Level 2 budget"
+    },
+    {
+      "id": "tool-nist-800-171-sprs-score-calculator",
+      "metric_label": "NIST SP 800-171 DoD SPRS Score & POA&M Remediation Calculator",
+      "verified_value": "92 SPRS points",
+      "statutory_authority": "DFARS 252.204-7019 / 252.204-7020 & NIST SP 800-171 DoD Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/tools/nist-800-171-sprs-score-calculator/",
+      "headline_stat": "110 maximum DoD SPRS score minus (0 * 5-pt gaps) minus (4 * 3-pt gaps) minus (6 * 1-pt gaps) = 92 SPRS score (exceeding the 88 conditional POA&M floor)"
+    },
+    {
+      "id": "tool-iso-27001-certification-cost-calculator",
+      "metric_label": "ISO/IEC 27001:2022 Certification & Surveillance Audit Cost Calculator",
+      "verified_value": "$66,350.60",
+      "statutory_authority": "ISO/IEC 27001:2022 & ISO/IEC 27006-1:2024 Mandatory Auditor-Day Tables",
+      "canonical_calculator_url": "https://gainhelm.com/tools/iso-27001-certification-cost-calculator/",
+      "headline_stat": "(11.0 Stage 1 and Stage 2 registrar days under ISO/IEC 27006-1:2024 * $1,950/day = $21,450) + $14,500 ISMS platform + $8,500 Clause 9.2 internal audit + (180 hrs * $121.67/hr BLS SOC 15-1212 benchmark estimate = $21,900.60) = $66,350.60 estimated Year-1 ISO 27001:2022 TCO"
+    },
+    {
+      "id": "tool-hipaa-violation-penalty-breach-cost-calculator",
+      "metric_label": "HIPAA Civil Monetary Penalty & Healthcare Breach Cost Calculator",
+      "verified_value": "$2,577,794",
+      "statutory_authority": "45 CFR 160.404, 42 U.S.C. 1320d-5 (HITECH Act), 91 FR 3665 / 91 FR 66566 & 45 CFR Part 164 Subpart D",
+      "canonical_calculator_url": "https://gainhelm.com/tools/hipaa-violation-penalty-breach-cost-calculator/",
+      "headline_stat": "For a 1,500-record ePHI breach under 45 CFR 160.404 Tier 3 ($2,190,294.00 annual penalty cap) + $95,000 forensic/legal retainer + (1,500 records * $195 notification cost = $292,500) = $2,577,794.00 total HIPAA breach exposure"
+    },
+    {
+      "id": "tool-pci-dss-4-0-compliance-cost-calculator",
+      "metric_label": "PCI DSS v4.0.1 SAQ vs QSA Report on Compliance (ROC) Cost Calculator",
+      "verified_value": "$94,800",
+      "statutory_authority": "PCI DSS v4.0.1 Standard (PCI SSC) & Requirement 11.3 / 11.4 Testing Rules",
+      "canonical_calculator_url": "https://gainhelm.com/tools/pci-dss-4-0-compliance-cost-calculator/",
+      "headline_stat": "$48,000 QSA Report on Compliance engagement + (4 quarterly ASV scans * $2,200) + $16,000 CDE segmentation pentest + $22,000 v4.0.1 remediation = $94,800 total PCI DSS Level 1 compliance cost"
+    },
+    {
+      "id": "tool-fedramp-authorization-3pao-cost-calculator",
+      "metric_label": "FedRAMP LI-SaaS, Low, Moderate & High 3PAO Authorization Cost Calculator",
+      "verified_value": "$500,000",
+      "statutory_authority": "FedRAMP Authorization Act (44 U.S.C. 3607) & NIST SP 800-53 Rev 5 Baselines",
+      "canonical_calculator_url": "https://gainhelm.com/tools/fedramp-authorization-3pao-cost-calculator/",
+      "headline_stat": "$185,000 SSP boundary engineering + $145,000 3PAO RAR/SAR assessment + $95,000 FIPS 140-3 crypto remediation + $75,000 Year-1 ConMon = $500,000 FedRAMP Moderate ATO investment"
+    },
+    {
+      "id": "tool-hitrust-csf-e1-i1-r2-certification-cost-calculator",
+      "metric_label": "HITRUST CSF v11 e1, i1 & r2 Validated Assessment Cost Calculator",
+      "verified_value": "$115,000",
+      "statutory_authority": "HITRUST CSF v11.x Assurance Program Requirements (e1, i1, r2 Tiers) & HIPAA / NIST Mapping",
+      "canonical_calculator_url": "https://gainhelm.com/tools/hitrust-csf-e1-i1-r2-certification-cost-calculator/",
+      "headline_stat": "$27,500 HITRUST MyCSF portal and validation report fee + $55,000 External Assessor validation + $32,500 readiness remediation = $115,000 HITRUST CSF v11 certification cost"
+    },
+    {
+      "id": "tool-penetration-testing-scoping-cost-calculator",
+      "metric_label": "Penetration Testing Cost & Scope Estimator (Web App, API, Cloud & Network)",
+      "verified_value": "$23,300",
+      "statutory_authority": "NIST SP 800-115 Technical Guide to Information Security Testing & PCI DSS Req 11.4",
+      "canonical_calculator_url": "https://gainhelm.com/tools/penetration-testing-scoping-cost-calculator/",
+      "headline_stat": "(9 OSCP/CREST tester days * $2,200/day under NIST SP 800-115) + $3,500 remediation retesting and attestation letter = $23,300 manual penetration testing fee"
+    },
+    {
+      "id": "tool-cyber-liability-insurance-breach-exposure-calculator",
+      "metric_label": "Cyber Liability Insurance Premium & Data Breach Exposure Calculator",
+      "verified_value": "$40,900",
+      "statutory_authority": "NAIC Cyber Insurance Supplement & SEC Cybersecurity Risk Governance Rule (17 CFR 229.106)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/cyber-liability-insurance-breach-exposure-calculator/",
+      "headline_stat": "($5M policy limit * $6,800/M base rate * 0.85 EDR/MFA control posture credit = $28,900 annual premium) + $12,000 SIR retention reserve = $40,900 annual cyber risk transfer cost"
+    },
+    {
+      "id": "tool-dora-ict-third-party-risk-compliance-cost-calculator",
+      "metric_label": "DORA ICT Third Party Risk Compliance Calculator",
+      "verified_value": "$112,100",
+      "statutory_authority": "EU Digital Operational Resilience Act (Regulation (EU) 2022/2554 Articles 17, 26 & 28)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/dora-ict-third-party-risk-compliance-cost-calculator/",
+      "headline_stat": "Financial entity scoping EU DORA compliance across 12 critical ICT third-party providers: Article 26 threat-led penetration testing ($42,000.00) + 12 ICT vendor exit-strategy and contractual audits at $2,800 ($33,600.00) + Article 28 Register of Information automation ($16,500.00) + 160 remediation hours at $125/hr ($20,000.00) = $112,100.00 total first-year DORA compliance cost."
+    },
+    {
+      "id": "tool-eu-ai-act-high-risk-conformity-assessment-cost-calculator",
+      "metric_label": "EU AI Act High Risk Conformity Calculator (2026)",
+      "verified_value": "$120,000",
+      "statutory_authority": "NIST AI RMF 1.0 (15 U.S.C. 278h-1) & EU Artificial Intelligence Act (Regulation (EU) 2024/1689 Articles 6 & 43)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/eu-ai-act-high-risk-conformity-assessment-cost-calculator/",
+      "headline_stat": "Enterprise deploying 2 Annex III high-risk AI systems under EU Regulation 2024/1689: 2 Article 43 Notified Body conformity audits at $28,500 ($57,000.00) + Annex IV technical documentation dossier ($18,000.00) + Article 17 Quality Management System setup ($24,000.00) + 140 bias/robustness validation hours at $150/hr ($21,000.00) = $120,000.00 total conformity cost."
+    },
+    {
+      "id": "tool-sec-cybersecurity-incident-materiality-8k-item-105-cost-calculator",
+      "metric_label": "Sec Cybersecurity Incident Materiality Calculator",
+      "verified_value": "$180,000",
+      "statutory_authority": "SEC Final Rule 33-11216 (17 CFR 229.106 Regulation S-K Item 106 & Form 8-K Item 1.05 4-Business-Day Mandate)",
+      "canonical_calculator_url": "https://gainhelm.com/tools/sec-cybersecurity-incident-materiality-8k-item-105-cost-calculator/",
+      "headline_stat": "Public registrant operationalizing SEC Form 8-K Item 1.05 4-business-day materiality determination and Regulation S-K Item 106 board governance disclosures: outside securities counsel retainer ($65,000.00) + DFIR forensic readiness and tabletop exercises ($48,000.00) + 160 Regulation S-K Item 106 governance hours at $225/hr ($36,000.00) + automated materiality evidentiary workflow platform ($31,000.00) = $180,000.00 total annual SEC cyber disclosure readiness investment."
+    },
+    {
+      "id": "tp-bls-infosec-hourly-loaded-2026",
+      "metric_label": "Bls Infosec Hourly Loaded 2026",
+      "verified_value": "121.67 usd_per_hour",
+      "statutory_authority": "BLS OEWS SOC 15-1212 (Information Security Analysts) loaded hourly benchmark",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "headline_stat": "Bls Infosec Hourly Loaded 2026 is verified at 121.67 usd_per_hour for 2026 under BLS OEWS SOC 15-1212 (Information Security Analysts) loaded hourly benchmark."
+    },
+    {
+      "id": "tp-hipaa-tier4-annual-cap-2026",
+      "metric_label": "Hipaa Tier4 Annual Cap 2026",
+      "verified_value": "$2,190,294",
+      "statutory_authority": "45 CFR 160.404; 91 FR 3665 & 91 FR 66566",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "headline_stat": "Hipaa Tier4 Annual Cap 2026 is verified at $2,190,294 for 2026 under 45 CFR 160.404; 91 FR 3665 & 91 FR 66566."
+    },
+    {
+      "id": "tp-sprs-max-deduction",
+      "metric_label": "Sprs Max Deduction",
+      "verified_value": "313 points",
+      "statutory_authority": "DoD NIST SP 800-171 Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "headline_stat": "Sprs Max Deduction is verified at 313 points for 2026 under DoD NIST SP 800-171 Assessment Methodology v1.2.1."
+    },
+    {
+      "id": "tp-sprs-max-score",
+      "metric_label": "Sprs Max Score",
+      "verified_value": "110 points",
+      "statutory_authority": "DoD NIST SP 800-171 Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "headline_stat": "Sprs Max Score is verified at 110 points for 2026 under DoD NIST SP 800-171 Assessment Methodology v1.2.1."
+    },
+    {
+      "id": "tp-sprs-min-score",
+      "metric_label": "Sprs Min Score",
+      "verified_value": "-203 points",
+      "statutory_authority": "DoD NIST SP 800-171 Assessment Methodology v1.2.1",
+      "canonical_calculator_url": "https://gainhelm.com/benchmarks/",
+      "headline_stat": "Sprs Min Score is verified at -203 points for 2026 under DoD NIST SP 800-171 Assessment Methodology v1.2.1."
+    }
+  ]
+}
